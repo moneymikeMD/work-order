@@ -2,8 +2,8 @@
 
 ## What this repo is
 
-A public specification of the ticket-as-contract layer extracted from night-watchman. The specification text, the conformance validator, the file binding and the Jira binding land as separate pieces
-of work; this file records how the repository itself is worked.
+A public specification of the ticket-as-contract layer extracted from night-watchman: the specification text (`SPEC.md`), the conformance validator (`conformance/`), the file binding
+(`bindings/file/`) and the Jira binding (`plugins/work-order-jira/`). This file records how the repository itself is worked.
 
 ## Standing rules
 
